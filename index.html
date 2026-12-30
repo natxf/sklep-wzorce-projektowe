@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sklep internetowy - wzorce projektowe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sklep internetowy</h1>
+  <p>Wersja ze wzorcami projektowymi. <a href="bez-wzorcow/index.html">Wersja bez wzorców</a></p>
+
+  <div class="kolumny">
+    <section>
+      <h2>Nowe zamówienie</h2>
+      <form id="formularz">
+        <label>Produkt <select id="produkt"></select></label>
+        <label>Ilość <input id="ilosc" type="number" min="1" value="1" required></label>
+        <label>Dostawa <select id="dostawa"></select></label>
+        <p id="info"></p>
+        <label>E-mail <input id="email" type="email" value="anna@example.com" required></label>
+        <label>Telefon <input id="telefon" value="555 123 456" required></label>
+        <label><input id="chceEmail" type="checkbox" checked> Powiadomienia e-mail</label>
+        <label><input id="chceSms" type="checkbox" checked> Powiadomienia SMS</label>
+        <p id="podsumowanie"></p>
+        <button>Zamawiam</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Zamówienia</h2>
+      <table>
+        <thead>
+          <tr><th>Nr</th><th>Produkt</th><th>Razem</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody id="zamowienia"></tbody>
+      </table>
+
+      <h2>Dziennik zdarzeń</h2>
+      <ol id="dziennik"></ol>
+    </section>
+  </div>
+
+  <script src="js/wspolne.js"></script>
+  <script src="js/api-platnosci.js"></script>
+  <script src="js/konfiguracja.js"></script>
+  <script src="js/dostawa.js"></script>
+  <script src="js/platnosc.js"></script>
+  <script src="js/powiadomienia.js"></script>
+  <script src="js/zamowienie.js"></script>
+  <script src="js/sklep.js"></script>
+  <script src="js/strona.js"></script>
+</body>
+</html>

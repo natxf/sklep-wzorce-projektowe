@@ -1,0 +1,90 @@
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: white;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+a {
+  color: #156082;
+}
+
+.kolumny {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.kolumny section {
+  flex: 1;
+  min-width: 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+select,
+input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+input[type="checkbox"] {
+  display: inline;
+  width: auto;
+}
+
+#info {
+  color: #555;
+}
+
+#podsumowanie {
+  padding: 10px;
+  background: #e8f1f5;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  color: white;
+  background: #156082;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #999;
+  cursor: default;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+#dziennik li {
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
